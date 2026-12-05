@@ -21,6 +21,11 @@ SLUGS = ('monitoring', 'sendif', 'number-detection', 'translator',
          'survey-monkey-webhook-manager', 'volchik-cheburashka',
          'russian-cheatsheet', 'pullyt', 'ai-factory')
 HOME_PATHS = ('en/index.html', 'es/index.html')
+REDIRECT_SOURCES = {
+    'astro.config.mjs', 'src/compoents/molecules/LocaleRedirect.astro',
+    'src/lib/browser-locale.ts', 'src/pages/index.astro',
+    'src/pages/projects/index.astro', 'src/pages/projects/[id].astro',
+}
 # The immutable pre-restyling fixture was captured in 2026. Only one token
 # per home belongs to the dynamic copyright; other dates remain protected.
 BASELINE_COPYRIGHT_YEAR = '2026'
@@ -99,7 +104,6 @@ def protected():
 
 def semantic(doc):
     body = doc.all('body')[0]
-    # Astro's automatic root redirect omits optional html/head tags.
     head = next(iter(doc.all('head')), doc)
     meta = [n.attrs for n in head.all('meta') if n.attrs.get('name') != 'theme-color']
     links = [n.attrs for n in head.all('link') if n.attrs.get('rel') in
@@ -142,9 +146,15 @@ class Contract(unittest.TestCase):
             raise AssertionError('dist vacío: ejecutar yarn build antes de los tests')
 
     def test_preservation(self):
-        assert_preserved_files(protected(), self.baseline['protected'], allow_ai_factory=True)
+        # Locale redirect behavior is covered against the built pages below.
+        current_sources = {p: digest for p, digest in protected().items() if p not in REDIRECT_SOURCES}
+        baseline_sources = {p: digest for p, digest in self.baseline['protected'].items()
+                            if p not in REDIRECT_SOURCES}
+        assert_preserved_files(current_sources, baseline_sources, allow_ai_factory=True)
         self.assertEqual(set(self.docs), set(self.baseline['pages']) | NEW_PAGE_PATHS)
         for path in self.baseline['pages']:
+            if not path.startswith(('en/', 'es/')):
+                continue
             doc = self.docs[path]
             with self.subTest(path=path):
                 old, new = self.baseline['pages'][path], semantic(doc)
@@ -167,6 +177,24 @@ class Contract(unittest.TestCase):
                 for key in ('title', 'lang', 'meta', 'links', 'structured'):
                     self.assertEqual(old[key], new[key], key)
                 self.assertEqual([tuple(image) for image in old['images']], new['images'])
+
+    def test_locale_redirects_run_before_the_body_and_offer_manual_links(self):
+        for path, doc in self.docs.items():
+            if path.startswith(('en/', 'es/')):
+                continue
+            with self.subTest(path=path):
+                route = path.removesuffix('index.html')
+                self.assertEqual({a.attrs.get('lang'): a.attrs['href'] for a in doc.all('a')},
+                                 {locale: f'/{locale}/{route}' for locale in ('en', 'es')})
+                head = doc.all('head')[0]
+                self.assertFalse(any(m.attrs.get('http-equiv') == 'refresh' for m in head.all('meta')))
+                self.assertIn({'name': 'robots', 'content': 'noindex, follow'},
+                              [m.attrs for m in head.all('meta')])
+                scripts = head.all('script')
+                self.assertEqual(len(scripts), 1)
+                self.assertFalse({'src', 'type', 'defer', 'async'} & scripts[0].attrs.keys())
+                self.assertIn('location.replace(', scripts[0].text(raw=True))
+                self.assertTrue(head.all('style'))
 
     def test_copyright_year(self):
         expected_year = str(datetime.now().year)
