@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-05T15:49:32.913Z",
+  "title": "Design System: Pau Segarra",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Mint",
+        "tonalRamp": [
+          "oklch(15% 0.0201 168.1)",
+          "oklch(24% 0.0364 168.1)",
+          "oklch(34% 0.0502 168.1)",
+          "oklch(46% 0.0602 168.1)",
+          "oklch(58% 0.0627 168.1)",
+          "oklch(70% 0.0533 168.1)",
+          "oklch(83% 0.0401 168.1)",
+          "oklch(95% 0.0188 168.1)"
+        ]
+      },
+      "on-accent": {
+        "role": "primary",
+        "displayName": "Dark green ink",
+        "tonalRamp": [
+          "oklch(15% 0.0085 166.4)",
+          "oklch(24% 0.0154 166.4)",
+          "oklch(34% 0.0213 166.4)",
+          "oklch(46% 0.0255 166.4)",
+          "oklch(58% 0.0266 166.4)",
+          "oklch(70% 0.0226 166.4)",
+          "oklch(83% 0.0170 166.4)",
+          "oklch(95% 0.0080 166.4)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Graphite",
+        "tonalRamp": [
+          "oklch(15% 0.0031 234.4)",
+          "oklch(24% 0.0057 234.4)",
+          "oklch(34% 0.0079 234.4)",
+          "oklch(46% 0.0094 234.4)",
+          "oklch(58% 0.0098 234.4)",
+          "oklch(70% 0.0084 234.4)",
+          "oklch(83% 0.0063 234.4)",
+          "oklch(95% 0.0029 234.4)"
+        ]
+      },
+      "surface-raised": {
+        "role": "neutral",
+        "displayName": "Raised graphite",
+        "tonalRamp": [
+          "oklch(15% 0.0045 229.7)",
+          "oklch(24% 0.0081 229.7)",
+          "oklch(34% 0.0112 229.7)",
+          "oklch(46% 0.0134 229.7)",
+          "oklch(58% 0.0140 229.7)",
+          "oklch(70% 0.0119 229.7)",
+          "oklch(83% 0.0089 229.7)",
+          "oklch(95% 0.0042 229.7)"
+        ]
+      },
+      "surface-hover": {
+        "role": "neutral",
+        "displayName": "Graphite hover",
+        "tonalRamp": [
+          "oklch(15% 0.0054 222.1)",
+          "oklch(24% 0.0098 222.1)",
+          "oklch(34% 0.0136 222.1)",
+          "oklch(46% 0.0163 222.1)",
+          "oklch(58% 0.0170 222.1)",
+          "oklch(70% 0.0144 222.1)",
+          "oklch(83% 0.0109 222.1)",
+          "oklch(95% 0.0051 222.1)"
+        ]
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Slate rule",
+        "tonalRamp": [
+          "oklch(15% 0.0062 223.3)",
+          "oklch(24% 0.0112 223.3)",
+          "oklch(34% 0.0154 223.3)",
+          "oklch(46% 0.0185 223.3)",
+          "oklch(58% 0.0192 223.3)",
+          "oklch(70% 0.0164 223.3)",
+          "oklch(83% 0.0123 223.3)",
+          "oklch(95% 0.0058 223.3)"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Cool white",
+        "tonalRamp": [
+          "oklch(15% 0.0021 185.3)",
+          "oklch(24% 0.0038 185.3)",
+          "oklch(34% 0.0052 185.3)",
+          "oklch(46% 0.0063 185.3)",
+          "oklch(58% 0.0065 185.3)",
+          "oklch(70% 0.0055 185.3)",
+          "oklch(83% 0.0042 185.3)",
+          "oklch(95% 0.0020 185.3)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted slate",
+        "tonalRamp": [
+          "oklch(15% 0.0054 206.4)",
+          "oklch(24% 0.0098 206.4)",
+          "oklch(34% 0.0135 206.4)",
+          "oklch(46% 0.0162 206.4)",
+          "oklch(58% 0.0169 206.4)",
+          "oklch(70% 0.0144 206.4)",
+          "oklch(83% 0.0108 206.4)",
+          "oklch(95% 0.0051 206.4)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Page display",
+        "purpose": "Page titles. Responds to viewport width."
+      },
+      "headline": {
+        "displayName": "Section heading",
+        "purpose": "Major sections within portfolio pages."
+      },
+      "title": {
+        "displayName": "Project title",
+        "purpose": "Titles in project records."
+      },
+      "body": {
+        "displayName": "Body copy",
+        "purpose": "Descriptions and professional profile."
+      },
+      "action": {
+        "displayName": "Action label",
+        "purpose": "Button-style links."
+      },
+      "navigation": {
+        "displayName": "Navigation copy",
+        "purpose": "Header links and language controls."
+      },
+      "label": {
+        "displayName": "Metadata",
+        "purpose": "Technology tags and language codes."
+      }
+    },
+    "motion": [
+      {
+        "name": "ease-standard",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Ease for link states and route markers."
+      },
+      {
+        "name": "link-state",
+        "value": "180ms",
+        "purpose": "Text, background, and border changes on links and disclosure controls."
+      },
+      {
+        "name": "route-node-state",
+        "value": "240ms",
+        "purpose": "Featured route node fill and border changes."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0.01ms",
+        "purpose": "Near-instant transitions when the visitor prefers reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "project-row-reflow",
+        "value": "55rem"
+      },
+      {
+        "name": "single-column",
+        "value": "43rem"
+      },
+      {
+        "name": "compact-profile-and-skills",
+        "value": "29rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Mint link from the home introduction to featured work.",
+      "html": "<a class=\"ds-button-primary\" href=\"#projects\">View My Work<svg class=\"ds-arrow\" width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 8h10m-4-4 4 4-4 4\"/></svg></a>",
+      "css": ".ds-button-primary { box-sizing: border-box; display: inline-flex; min-height: 2.75rem; align-items: center; justify-content: space-between; gap: 0.75rem; border: 1px solid var(--border, #2e3b40); padding: 0.6rem 0.85rem; font: 600 0.875rem/1.5 Geist, sans-serif; text-decoration: none; background: var(--accent, #bcf2dc); border-color: var(--accent, #bcf2dc); color: var(--on-accent, #14251e); }\n.ds-button-primary:hover { background: var(--text, #edf3f2); border-color: var(--text, #edf3f2); }\n.ds-button-primary .ds-arrow { flex: none; }\n.ds-button-primary { transition: color 180ms var(--ease, cubic-bezier(0.22, 1, 0.36, 1)), background-color 180ms var(--ease, cubic-bezier(0.22, 1, 0.36, 1)), border-color 180ms var(--ease, cubic-bezier(0.22, 1, 0.36, 1)); }\n.ds-button-primary:focus-visible { outline: 2px solid var(--accent, #bcf2dc); outline-offset: 4px; }\n.ds-button-primary:active { opacity: 0.82; }\n@media (prefers-reduced-motion: reduce) { .ds-button-primary { transition-duration: 0.01ms; } }"
+    },
+    {
+      "name": "Secondary Action",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Outlined link for a secondary destination.",
+      "html": "<a class=\"ds-button-secondary\" href=\"#contact\">Get In Touch<svg class=\"ds-arrow\" width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12 12 4M5 4h7v7\"/></svg></a>",
+      "css": ".ds-button-secondary { box-sizing: border-box; display: inline-flex; min-height: 2.75rem; align-items: center; justify-content: space-between; gap: 0.75rem; border: 1px solid var(--border, #2e3b40); padding: 0.6rem 0.85rem; font: 600 0.875rem/1.5 Geist, sans-serif; text-decoration: none; background: transparent; color: var(--text, #edf3f2); }\n.ds-button-secondary:hover { color: var(--accent, #bcf2dc); border-color: var(--accent, #bcf2dc); background: var(--surface-raised, #171f23); }\n.ds-button-secondary .ds-arrow { flex: none; }\n.ds-button-secondary { transition: color 180ms var(--ease, cubic-bezier(0.22, 1, 0.36, 1)), background-color 180ms var(--ease, cubic-bezier(0.22, 1, 0.36, 1)), border-color 180ms var(--ease, cubic-bezier(0.22, 1, 0.36, 1)); }\n.ds-button-secondary:focus-visible { outline: 2px solid var(--accent, #bcf2dc); outline-offset: 4px; }\n.ds-button-secondary:active { opacity: 0.82; }\n@media (prefers-reduced-motion: reduce) { .ds-button-secondary { transition-duration: 0.01ms; } }"
+    },
+    {
+      "name": "Technology Tag",
+      "kind": "chip",
+      "refersTo": "technology-tag",
+      "description": "Static label for a technology used by a project.",
+      "html": "<span class=\"ds-tech-tag\">Tauri 2</span>",
+      "css": ".ds-tech-tag { display: inline-block; padding: 0.25rem 0.5rem; border: 1px solid var(--border, #2e3b40); background: var(--surface-raised, #171f23); color: var(--muted, #a9b8ba); font: 400 0.75rem/1.5 Geist, sans-serif; overflow-wrap: anywhere; }"
+    },
+    {
+      "name": "Site Navigation",
+      "kind": "nav",
+      "refersTo": "site-navigation",
+      "description": "Localized site links with an underline marking the current page.",
+      "html": "<nav class=\"ds-site-nav\" aria-label=\"Home\"><a href=\"/en/\" aria-current=\"page\">Home</a><a href=\"#about\">About Me</a><a href=\"/en/projects/\">Projects</a><a href=\"/en/#contact\">Contact</a></nav>",
+      "css": ".ds-site-nav { display: flex; gap: clamp(1rem, 3vw, 2rem); min-height: 4.5rem; border-bottom: 1px solid var(--border, #2e3b40); font: 400 0.875rem/1.5 Geist, sans-serif; }\n.ds-site-nav a { display: grid; align-items: center; position: relative; min-height: 2.75rem; color: var(--muted, #a9b8ba); text-decoration: none; }\n.ds-site-nav a:hover, .ds-site-nav [aria-current=\"page\"] { color: var(--text, #edf3f2); }\n.ds-site-nav [aria-current=\"page\"]::after { content: \"\"; position: absolute; inset: auto 0 -1px; height: 2px; background: var(--accent, #bcf2dc); }\n@media (max-width: 43rem) { .ds-site-nav { min-height: 2.75rem; } }\n.ds-site-nav a { transition: color 180ms var(--ease, cubic-bezier(0.22, 1, 0.36, 1)), background-color 180ms var(--ease, cubic-bezier(0.22, 1, 0.36, 1)), border-color 180ms var(--ease, cubic-bezier(0.22, 1, 0.36, 1)); }\n.ds-site-nav a:focus-visible { outline: 2px solid var(--accent, #bcf2dc); outline-offset: 4px; }\n.ds-site-nav a:active { opacity: 0.82; }\n@media (prefers-reduced-motion: reduce) { .ds-site-nav a { transition-duration: 0.01ms; } }"
+    },
+    {
+      "name": "Language Switcher",
+      "kind": "nav",
+      "refersTo": "language-switcher",
+      "description": "Native disclosure for opening the equivalent page in another locale.",
+      "html": "<details class=\"ds-language-switcher\"><summary aria-label=\"Language: English\"><span lang=\"en\">English</span><svg class=\"ds-arrow\" width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 6l4 4 4-4\"/></svg></summary><div class=\"ds-language-options\"><a href=\"/en/\" lang=\"en\" aria-current=\"true\"><span>English</span><span class=\"ds-language-code\">en</span></a><a href=\"/es/\" lang=\"es\"><span>Español</span><span class=\"ds-language-code\">es</span></a></div></details>",
+      "css": ".ds-language-switcher { position: relative; width: max-content; margin-inline-start: auto; color: var(--text, #edf3f2); font: 400 0.875rem/1.5 Geist, sans-serif; }\n.ds-language-switcher summary { box-sizing: border-box; display: flex; align-items: center; gap: 0.45rem; min-height: 2.75rem; padding-inline: 0.6rem; border: 1px solid transparent; list-style: none; cursor: pointer; }\n.ds-language-switcher summary::-webkit-details-marker { display: none; }\n.ds-language-switcher summary:hover, .ds-language-switcher[open] summary { background: var(--surface-raised, #171f23); border-color: var(--border, #2e3b40); }\n.ds-language-switcher[open] .ds-arrow { transform: rotate(180deg); }\n.ds-language-options { position: absolute; z-index: 5; inset: calc(100% + 0.5rem) 0 auto auto; width: 10rem; padding: 0.25rem; border: 1px solid var(--border, #2e3b40); background: var(--surface-raised, #171f23); }\n.ds-language-options a { display: flex; align-items: center; justify-content: space-between; padding: 0.65rem; color: var(--text, #edf3f2); text-decoration: none; }\n.ds-language-options a:hover { background: var(--surface-hover, #1d282c); }\n.ds-language-options [aria-current=\"true\"] { color: var(--accent, #bcf2dc); }\n.ds-language-code { color: var(--muted, #a9b8ba); font-size: 0.75rem; text-transform: uppercase; }\n.ds-language-switcher summary { transition: color 180ms var(--ease, cubic-bezier(0.22, 1, 0.36, 1)), background-color 180ms var(--ease, cubic-bezier(0.22, 1, 0.36, 1)), border-color 180ms var(--ease, cubic-bezier(0.22, 1, 0.36, 1)); }\n.ds-language-switcher summary:focus-visible { outline: 2px solid var(--accent, #bcf2dc); outline-offset: 4px; }\n.ds-language-switcher summary:active { opacity: 0.82; }\n@media (prefers-reduced-motion: reduce) { .ds-language-switcher summary { transition-duration: 0.01ms; } }\n.ds-language-options a { transition: color 180ms var(--ease, cubic-bezier(0.22, 1, 0.36, 1)), background-color 180ms var(--ease, cubic-bezier(0.22, 1, 0.36, 1)), border-color 180ms var(--ease, cubic-bezier(0.22, 1, 0.36, 1)); }\n.ds-language-options a:focus-visible { outline: 2px solid var(--accent, #bcf2dc); outline-offset: 4px; }\n.ds-language-options a:active { opacity: 0.82; }\n@media (prefers-reduced-motion: reduce) { .ds-language-options a { transition-duration: 0.01ms; } }"
+    },
+    {
+      "name": "Project Record",
+      "kind": "card",
+      "refersTo": "project-record",
+      "description": "A divider-delimited, full-row link with a project summary and technical metadata.",
+      "html": "<article class=\"ds-project-record\"><h3 class=\"ds-project-name\"><a class=\"ds-project-link\" href=\"/en/projects/ai-factory/\"><span>AI Factory</span><svg class=\"ds-arrow\" width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12 12 4M5 4h7v7\"/></svg></a></h3><div class=\"ds-project-summary\"><p>Local GitHub automation through visual workflows and CLI agents, built with Tauri 2, Rust and React.</p><div class=\"ds-tech-tags\"><span class=\"ds-tech-tag\">Tauri 2</span><span class=\"ds-tech-tag\">Rust</span><span class=\"ds-tech-tag\">React</span><span class=\"ds-tech-tag\">React Flow</span><span class=\"ds-tech-tag\">Tailwind CSS</span></div></div><div class=\"ds-project-features\"><p>Key Features:</p><ul><li>Local CLI agent execution</li><li>Visual workflow editing</li><li>Four GitHub triggers</li><li>GitHub tokens per account</li><li>Run history and persistent artifacts</li></ul></div></article>",
+      "css": ".ds-project-record { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.55fr) minmax(0, 0.9fr); gap: clamp(1.25rem, 4vw, 3rem); align-items: start; padding-block: 1.75rem; border-bottom: 1px solid var(--border, #2e3b40); background: var(--surface, #101518); color: var(--text, #edf3f2); font-family: Geist, sans-serif; }\n.ds-project-name { margin: 0; font: 600 clamp(1.5rem, 3vw, 2rem)/1.1 var(--display, \"Barlow Semi Condensed\", sans-serif); letter-spacing: -0.025em; overflow-wrap: anywhere; }\n.ds-project-link { display: flex; align-items: baseline; gap: 0.6rem; color: inherit; text-decoration: none; }\n.ds-project-link .ds-arrow { flex: none; color: var(--accent, #bcf2dc); }\n.ds-project-link::after { content: \"\"; position: absolute; inset: 0; }\n.ds-project-record:hover .ds-project-name, .ds-project-record:focus-within .ds-project-name { color: var(--accent, #bcf2dc); }\n.ds-project-record:has(.ds-project-link:focus-visible) { outline: 2px solid var(--accent, #bcf2dc); outline-offset: 4px; }\n.ds-project-link:focus-visible { outline: none; }\n.ds-project-link:active { opacity: 0.82; }\n.ds-project-summary > p { margin: 0; color: var(--muted, #a9b8ba); font-size: 0.9375rem; line-height: 1.6; }\n.ds-tech-tags { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-block-start: 0.85rem; }\n.ds-tech-tag { display: inline-block; padding: 0.25rem 0.5rem; border: 1px solid var(--border, #2e3b40); background: var(--surface-raised, #171f23); color: var(--muted, #a9b8ba); font: 400 0.75rem/1.5 Geist, sans-serif; overflow-wrap: anywhere; }\n.ds-project-features { font-size: 0.875rem; }\n.ds-project-features > p { margin: 0 0 0.4rem; font-weight: 600; }\n.ds-project-features ul { margin: 0; padding-inline-start: 1rem; color: var(--muted, #a9b8ba); line-height: 1.6; list-style: square; }\n.ds-project-features li::marker { color: var(--accent, #bcf2dc); }\n@media (max-width: 55rem) { .ds-project-record { grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr); } .ds-project-features { grid-column: 2; } }\n@media (max-width: 43rem) { .ds-project-record { grid-template-columns: minmax(0, 1fr); gap: 0.85rem; } .ds-project-link { justify-content: space-between; } .ds-project-features { grid-column: auto; } }"
+    },
+    {
+      "name": "Featured Project Routes",
+      "kind": "nav",
+      "refersTo": "featured-index",
+      "description": "Linked project titles with a line connecting the corresponding markers.",
+      "html": "<nav class=\"ds-featured-index\" aria-labelledby=\"featured-index-title\"><h2 id=\"featured-index-title\">Featured Projects</h2><ul><li><a href=\"/en/projects/number-detection/\"><span class=\"ds-route-node\" aria-hidden=\"true\"></span><span>Number Detection</span><svg class=\"ds-arrow\" width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12 12 4M5 4h7v7\"></path></svg></a></li><li><a href=\"/en/projects/ai-factory/\"><span class=\"ds-route-node\" aria-hidden=\"true\"></span><span>AI Factory</span><svg class=\"ds-arrow\" width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12 12 4M5 4h7v7\"></path></svg></a></li><li><a href=\"/en/projects/russian-cheatsheet/\"><span class=\"ds-route-node\" aria-hidden=\"true\"></span><span>Russian Cheatsheet</span><svg class=\"ds-arrow\" width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12 12 4M5 4h7v7\"></path></svg></a></li><li><a href=\"/en/projects/volchik-cheburashka/\"><span class=\"ds-route-node\" aria-hidden=\"true\"></span><span>Volchik &amp; Cheburashka</span><svg class=\"ds-arrow\" width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12 12 4M5 4h7v7\"></path></svg></a></li></ul></nav>",
+      "css": ".ds-featured-index { min-width: 0; background: var(--surface, #101518); color: var(--text, #edf3f2); font: 400 1rem/1.5 Geist, sans-serif; }\n.ds-featured-index h2 { margin: 0; padding-block-end: 0.85rem; font-size: 0.875rem; font-weight: 600; color: var(--muted, #a9b8ba); }\n.ds-featured-index ul { margin: 0; padding: 0; list-style: none; border-block: 1px solid var(--border, #2e3b40); }\n.ds-featured-index li + li { border-block-start: 1px solid var(--border, #2e3b40); }\n.ds-featured-index a { box-sizing: border-box; display: grid; grid-template-columns: 1.25rem minmax(0, 1fr) auto; gap: 0.75rem; align-items: center; min-height: 3.5rem; padding: 0.65rem 0.85rem; color: inherit; text-decoration: none; font-size: 0.9375rem; font-weight: 500; }\n.ds-featured-index a:is(:hover, :focus-visible) { background: var(--surface-raised, #171f23); color: var(--accent, #bcf2dc); }\n.ds-featured-index .ds-arrow { color: var(--muted, #a9b8ba); }\n.ds-featured-index a:is(:hover, :focus-visible) .ds-arrow { color: var(--accent, #bcf2dc); }\n.ds-route-node { position: relative; display: grid; align-items: center; align-self: stretch; }\n.ds-route-node::before { content: \"\"; position: absolute; inset: -0.7rem auto -0.7rem 0.25rem; border-inline-start: 1px solid var(--border, #2e3b40); }\n.ds-featured-index li:first-child .ds-route-node::before { inset-block-start: 50%; }\n.ds-featured-index li:last-child .ds-route-node::before { inset-block-end: 50%; }\n.ds-route-node::after { box-sizing: border-box; content: \"\"; position: relative; width: 0.5625rem; height: 0.5625rem; border: 1px solid var(--muted, #a9b8ba); background: var(--surface, #101518); transform: rotate(45deg); transition: background-color 240ms var(--ease, cubic-bezier(0.22, 1, 0.36, 1)), border-color 240ms var(--ease, cubic-bezier(0.22, 1, 0.36, 1)); }\n.ds-featured-index a:is(:hover, :focus-visible) .ds-route-node::before { border-color: var(--accent, #bcf2dc); }\n.ds-featured-index a:is(:hover, :focus-visible) .ds-route-node::after { background: var(--accent, #bcf2dc); border-color: var(--accent, #bcf2dc); }\n@media (prefers-reduced-motion: reduce) { .ds-route-node::after { transition-duration: 0.01ms; } }\n.ds-featured-index a { transition: color 180ms var(--ease, cubic-bezier(0.22, 1, 0.36, 1)), background-color 180ms var(--ease, cubic-bezier(0.22, 1, 0.36, 1)), border-color 180ms var(--ease, cubic-bezier(0.22, 1, 0.36, 1)); }\n.ds-featured-index a:focus-visible { outline: 2px solid var(--accent, #bcf2dc); outline-offset: 4px; }\n.ds-featured-index a:active { opacity: 0.82; }\n@media (prefers-reduced-motion: reduce) { .ds-featured-index a { transition-duration: 0.01ms; } }"
+    },
+    {
+      "name": "Contact Link",
+      "kind": "button",
+      "refersTo": "contact-link",
+      "description": "Square outlined contact action with a channel icon and direction arrow.",
+      "html": "<a href=\"mailto:pausegarra.b@gmail.com\" class=\"ds-contact-link\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"2.5\" y=\"4.5\" width=\"15\" height=\"11\" rx=\"1\"/><path d=\"m3 6 7 5 7-5\"/></svg><span>Email</span><svg class=\"ds-arrow\" width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 8h10m-4-4 4 4-4 4\"/></svg></a>",
+      "css": ".ds-contact-link { box-sizing: border-box; display: inline-flex; min-height: 2.75rem; align-items: center; gap: 0.6rem; padding: 0.6rem 0.85rem; border: 1px solid var(--border, #2e3b40); color: var(--text, #edf3f2); font: 400 0.875rem/1.5 Geist, sans-serif; text-decoration: none; }\n.ds-contact-link:hover { border-color: var(--accent, #bcf2dc); color: var(--accent, #bcf2dc); }\n.ds-contact-link .ds-arrow { color: var(--accent, #bcf2dc); }\n.ds-contact-link { transition: color 180ms var(--ease, cubic-bezier(0.22, 1, 0.36, 1)), background-color 180ms var(--ease, cubic-bezier(0.22, 1, 0.36, 1)), border-color 180ms var(--ease, cubic-bezier(0.22, 1, 0.36, 1)); }\n.ds-contact-link:focus-visible { outline: 2px solid var(--accent, #bcf2dc); outline-offset: 4px; }\n.ds-contact-link:active { opacity: 0.82; }\n@media (prefers-reduced-motion: reduce) { .ds-contact-link { transition-duration: 0.01ms; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Atlas de conexiones",
+    "overview": "The portfolio lets hiring teams scan projects, identify the engineering involved, and open the work. Condensed headings mark the start of each subject. Aligned dividers carry the eye across names, descriptions, and technical detail.\n\nGraphite surfaces run through the home, catalogue, and project pages. Mint marks actions and connections. Project illustrations and the profile photo retain their own colors within the dark frame.",
+    "keyCharacteristics": [
+      "Graphite planes with thin, aligned dividers.",
+      "Condensed headings paired with plain sans-serif body text.",
+      "Mint cues for actions, focus, and the featured project routes.",
+      "Square controls, metadata tags, and image frames."
+    ],
+    "rules": [
+      {
+        "name": "The Mint Accent Rule",
+        "body": "Use mint for actions, current and focused states, and a few small signals such as markers or profile figures. Set long reading copy in muted slate.",
+        "section": "colors"
+      },
+      {
+        "name": "The Condensed Heading Rule",
+        "body": "Use Barlow Semi Condensed for headings and prominent figures. Keep navigation, prose, and metadata in Geist.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Surfaces Rule",
+        "body": "Use tone and dividers for grouping and overlay edges. Keep interface surfaces free of drop shadows.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do Align project summaries and feature lists across records at wide widths.",
+      "Do Give the full project row a visible keyboard focus outline.",
+      "Do Frame project illustrations and the profile photo while retaining their original palette."
+    ],
+    "donts": [
+      "Don't Add drop shadows to separate graphite interface surfaces.",
+      "Don't Style static technology tags as interactive controls.",
+      "Don't Add decorative accent fills to headings or reading areas."
+    ]
+  }
+}

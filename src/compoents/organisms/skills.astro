@@ -1,7 +1,6 @@
 ---
 import { Icon } from 'astro-icon/components';
 import Title from "../atoms/Title.astro";
-import Divider from "../atoms/Divider.astro";
 
 interface Props {
   copy: {
@@ -15,13 +14,13 @@ const { copy } = Astro.props;
 const skills = [
   { name: "Java", icon: "devicon:java" },
   { name: "Quarkus", icon: "devicon:quarkus" },
-  { name: "Node.js", icon: "devicon:nodejs-wordmark" },
+  { name: "Node.js", icon: "devicon:nodejs" },
   { name: "PostgreSQL", icon: "devicon:postgresql" },
-  { name: "MongoDB", icon: "devicon:mongodb-wordmark" },
+  { name: "MongoDB", icon: "devicon:mongodb" },
   { name: "Docker", icon: "devicon:docker" },
   { name: "Kubernetes", icon: "devicon:kubernetes" },
   { name: "Express.js", icon: "devicon:express" },
-  { name: "CI/CD", icon: "material-symbols:sync-alt" },
+  { name: "CI/CD", icon: null },
   { name: "Spring Boot", icon: "devicon:spring" },
   { name: "React.js", icon: "devicon:react" },
   { name: "Javascript", icon: "devicon:javascript" },
@@ -31,22 +30,22 @@ const skills = [
 ];
 ---
 
-<section class="site-section">
-  <div class="site-container">
-    <div class="mb-8 md:mb-12">
-      <Title as="h2" title={copy.title} />
-      <Divider />
-      <p class="mt-6 max-w-2xl text-base text-muted">{copy.description}</p>
-    </div>
-    <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
+<section class="site-container section-band section-split">
+  <Title as="h2" title={copy.title} />
+  <div>
+    <p class="section-description">{copy.description}</p>
+    <ul class="skills-list">
       {skills.map((skill) => (
-        <div class="surface flex min-w-0 items-center gap-3 rounded-lg p-3">
-          <div class="shrink-0 text-2xl">
-            {skill.name === 'CI/CD' ? <span aria-hidden="true">↻</span> : <Icon name={skill.icon} aria-hidden="true" />}
-          </div>
-          <span class="min-w-0 text-sm font-medium">{skill.name}</span>
-        </div>
+        <li>
+          {skill.icon === null ? (
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor"
+              stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 7h14m-4-4 4 4-4 4m4 2H3m4-4-4 4 4 4" />
+            </svg>
+          ) : <Icon name={skill.icon} aria-hidden="true" />}
+          <span>{skill.name}</span>
+        </li>
       ))}
-    </div>
+    </ul>
   </div>
 </section>

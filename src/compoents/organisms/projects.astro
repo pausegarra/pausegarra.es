@@ -1,5 +1,6 @@
 ---
 import Project from "../molecules/Project.astro";
+import Arrow from "../atoms/Arrow.astro";
 import Title from "../atoms/Title.astro";
 import { getRelativeLocaleUrl } from "astro:i18n";
 import { type Locale } from "../../lib/i18n";
@@ -18,22 +19,20 @@ const { locale, copy } = Astro.props;
 const projects = await getFeaturedProjectsForLocale(locale);
 ---
 
-<section class="site-section">
-  <div class="site-container">
-    <div class="mb-8 md:mb-12">
-      <Title transitionName="projects-title" as="h2" title={copy.title} />
-      <div aria-hidden="true" transition:name="projects-divider" class="mt-4 h-1 w-12 rounded-full bg-[rgb(var(--accent))]"></div>
-    </div>
-    <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
-      {projects.map((project) => (
-        <Project
-          project={project.data}
-          href={getRelativeLocaleUrl(locale, `projects/${getProjectSlug(project.slug)}`)}
-          transitionKey={`${locale}-${getProjectSlug(project.slug)}`}
-          keyFeaturesLabel={copy.keyFeatures}
-        />
-      ))}
-    </div>
-    <a href={getRelativeLocaleUrl(locale, "projects")} class="button button-secondary interactive mt-8">{copy.button}</a>
+<section id="projects" class="site-container section-band">
+  <div class="section-heading">
+    <Title transitionName="projects-title" as="h2" title={copy.title} />
+    <a href={getRelativeLocaleUrl(locale, "projects")} class="button button-secondary">{copy.button}<Arrow /></a>
   </div>
+  <div aria-hidden="true" transition:name="projects-divider" class="projects-rule"></div>
+  <ul class="project-list">
+    {projects.map((project) => (
+      <Project
+        project={project.data}
+        href={getRelativeLocaleUrl(locale, `projects/${getProjectSlug(project.slug)}`)}
+        transitionKey={`${locale}-${getProjectSlug(project.slug)}`}
+        keyFeaturesLabel={copy.keyFeatures}
+      />
+    ))}
+  </ul>
 </section>

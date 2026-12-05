@@ -149,6 +149,9 @@ class Contract(unittest.TestCase):
             with self.subTest(path=path):
                 old, new = self.baseline['pages'][path], semantic(doc)
                 old_words, new_words = Counter(old['words']), Counter(new['words'])
+                # The baseline locale picker used a decorative text chevron.
+                # Its new SVG icon contributes no text to the page.
+                old_words.pop('▾', None)
                 old_hrefs = Counter(old['hrefs'])
                 if path in HOME_PATHS:
                     self.assertGreater(old_words[BASELINE_COPYRIGHT_YEAR], 0)
