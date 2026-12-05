@@ -64,10 +64,15 @@ def document(relative):
 
 
 def card_slugs(doc, locale):
-    # Project cards include a feature heading; contact cards also have an h3.
-    anchors = [a for a in doc.all('a') if a.all('h3') and a.all('h4')]
+    # Project records link from their headings. The homepage also has quick links outside the records.
     prefix = f'/{locale}/projects/'
-    hrefs = [a.attrs.get('href', '') for a in anchors]
+    hrefs = []
+    for article in doc.all('article'):
+        headings = article.all('h2') + article.all('h3')
+        links = [anchor for heading in headings for anchor in heading.all('a')]
+        if len(links) != 1:
+            raise AssertionError('falta el enlace de título de un proyecto')
+        hrefs.append(links[0].attrs.get('href', ''))
     if not all(href.startswith(prefix) for href in hrefs):
         raise AssertionError('tarjeta sin enlace a detalle de su locale')
     slugs = [href.removeprefix(prefix).strip('/') for href in hrefs]

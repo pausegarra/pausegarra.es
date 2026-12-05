@@ -1,7 +1,7 @@
 {
   "name": "pausegarra.es",
   "type": "module",
-  "version": "1.10.0",
+  "version": "1.11.0",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.6.0",
+    "@fontsource/barlow-semi-condensed": "^5.3.0",
     "@fontsource/geist": "^5.3.0",
     "@iconify-json/devicon": "^1.2.24",
     "@iconify-json/entypo-social": "^1.2.2",

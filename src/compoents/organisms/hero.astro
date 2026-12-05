@@ -1,31 +1,42 @@
 ---
-import Title from "../atoms/Title.astro";
+import { getRelativeLocaleUrl } from "astro:i18n";
+import Arrow from "../atoms/Arrow.astro";
+import { fallbackLocale, isLocale, siteCopy, type SiteCopy } from "../../lib/i18n";
+import { getFeaturedProjectsForLocale, getProjectSlug } from "../../lib/projects";
 
 interface Props {
-  copy: {
-    title: string;
-    subtitle: string;
-    description: string;
-    primaryCta: string;
-    secondaryCta: string;
-  };
+  copy: SiteCopy["hero"];
 }
 
 const { copy } = Astro.props;
+const locale = Astro.currentLocale && isLocale(Astro.currentLocale) ? Astro.currentLocale : fallbackLocale;
+const projects = await getFeaturedProjectsForLocale(locale);
 ---
 
-<section class="site-section">
-  <div class="site-container">
-    <div class="max-w-[680px]">
-      <Title class="hero-heading mb-6" title={copy.title} as="h1" />
-      <h2 class="mb-6 text-2xl font-medium md:text-3xl">
-        <span id="typing-target">{copy.subtitle}</span>
-      </h2>
-      <p class="mb-8 text-lg text-muted">{copy.description}</p>
-      <div class="flex flex-wrap gap-4">
-        <a href="#about" class="button button-primary interactive">{copy.primaryCta}</a>
-        <a href="#contact" class="button button-secondary interactive">{copy.secondaryCta}</a>
-      </div>
+<section class="site-container hero" aria-labelledby="hero-title">
+  <div class="hero-intro">
+    <h1 id="hero-title">{copy.title}</h1>
+    <p class="hero-subtitle" id="typing-target">{copy.subtitle}</p>
+    <p class="hero-description">{copy.description}</p>
+    <div class="actions">
+      <a href="#projects" class="button button-primary">{copy.primaryCta}<Arrow /></a>
+      <a href="#contact" class="button button-secondary">{copy.secondaryCta}<Arrow direction="diagonal" /></a>
     </div>
   </div>
+  {projects.length > 0 && (
+    <nav class="featured-index" aria-labelledby="featured-index-title">
+      <h2 id="featured-index-title">{siteCopy[locale].projects.title}</h2>
+      <ul class="featured-routes">
+        {projects.map((project) => (
+          <li>
+            <a href={getRelativeLocaleUrl(locale, `projects/${getProjectSlug(project.slug)}`)}>
+              <span class="route-node" aria-hidden="true"></span>
+              <span>{project.data.title}</span>
+              <Arrow direction="diagonal" />
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  )}
 </section>

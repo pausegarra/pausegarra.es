@@ -1,4 +1,5 @@
 ---
+import Arrow from "../atoms/Arrow.astro";
 import { Icon } from "astro-icon/components";
 
 interface Props {
@@ -11,15 +12,15 @@ const { link, title, icon } = Astro.props;
 const isExternal = link.startsWith('http');
 ---
 
-<a
-  href={link}
-  aria-label={`Contact via ${title}`}
-  target={isExternal ? '_blank' : undefined}
-  rel={isExternal ? 'noopener noreferrer' : undefined}
-  class="surface interactive flex min-w-0 items-center gap-4 rounded-xl p-4 hover:bg-[var(--surface-hover)]"
->
-  <div class="shrink-0 text-2xl text-[rgb(var(--accent-light))]">
-    {icon === 'material-symbols:alternate-email' ? <span aria-hidden="true">@</span> : <Icon name={icon} aria-hidden="true" />}
-  </div>
-  <h3 class="min-w-0 text-lg font-semibold">{title}</h3>
+<a href={link} target={isExternal ? "_blank" : undefined}
+  rel={isExternal ? "noopener noreferrer" : undefined} class="contact-link">
+  {icon === "email" ? (
+    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor"
+      stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <rect x="2.5" y="4.5" width="15" height="11" rx="1" />
+      <path d="m3 6 7 5 7-5" />
+    </svg>
+  ) : <Icon name={icon} aria-hidden="true" />}
+  <span>{title}</span>
+  <Arrow direction={isExternal ? "diagonal" : "right"} />
 </a>
